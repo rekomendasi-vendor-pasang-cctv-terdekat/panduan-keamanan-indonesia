@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 # Ganti URL di bawah setelah Anda mendapatkan domain .vercel.app dari Vercel
-Sitemap: https://GANTI-DOMAIN-VERCEL-ANDA.vercel.app/sitemap.xml
+Sitemap: https://panduan-keamanan-indonesia.vercel.app//sitemap.xml
